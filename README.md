@@ -1,5 +1,5 @@
 # PZero F3 dataset
-[![DOI](https://zenodo.org/badge/942090951.svg)](https://doi.org/10.5281/zenodo.21792099)
+[![DOI](https://zenodo.org/badge/1103728735.svg)](https://doi.org/10.5281/zenodo.23472433)
 
 
 PZero and PyMeshIt project files and well-conversion scripts for the F3 North Sea dataset.
